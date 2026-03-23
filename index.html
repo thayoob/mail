@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muyyuddeen Thayoob | From Artisan to Architect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ml-green: #09C269;
+            --ml-dark: #111111;
+            --ml-light: #FDFDFD;
+            --ml-gray: #71717A;
+            --accent-soft: #ECFDF5;
+            --border-sketch: #D1D5DB;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Space Grotesk', -apple-system, sans-serif;
+            background-color: var(--ml-light);
+            color: var(--ml-dark);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 60px auto;
+            background: white;
+            border: 3px solid var(--ml-dark);
+            box-shadow: 12px 12px 0px var(--ml-green);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .header {
+            padding: 100px 60px;
+            background: var(--ml-dark);
+            color: white;
+            text-align: left;
+            position: relative;
+            background-image: linear-gradient(rgba(17, 17, 17, 0.8), rgba(17, 17, 17, 0.9)), url('conch_shell_art_1774241060230.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-title {
+            font-size: 60px;
+            margin-bottom: 12px;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            color: var(--ml-green);
+            font-weight: 500;
+            letter-spacing: 1px;
+            background: rgba(0,0,0,0.4);
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 4px;
+        }
+
+        .section {
+            padding: 80px 60px;
+            border-bottom: 2px dashed var(--border-sketch);
+        }
+
+        .section:last-child { border-bottom: none; }
+
+        .section-header {
+            margin-bottom: 40px;
+        }
+
+        .section-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--ml-green);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 40px;
+            letter-spacing: -1px;
+            color: var(--ml-dark);
+        }
+
+        p {
+            font-size: 19px;
+            margin-bottom: 30px;
+            color: #27272A;
+            font-weight: 400;
+        }
+
+        .highlight-box {
+            background: var(--accent-soft);
+            padding: 40px;
+            border: 2px solid var(--ml-green);
+            margin: 40px 0;
+            position: relative;
+        }
+
+        .highlight-box h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--ml-dark);
+        }
+
+        .quote-block {
+            padding: 40px;
+            border-left: 10px solid var(--ml-green);
+            background: #F8FAFC;
+            font-style: italic;
+            font-size: 22px;
+            margin: 40px 0;
+            line-height: 1.4;
+        }
+
+        .skill-matrix {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .skill-item {
+            background: #F4F4F5;
+            padding: 24px;
+            border: 2px solid var(--ml-dark);
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .skill-level {
+            color: var(--ml-green);
+        }
+
+        .bar-bg {
+            height: 12px;
+            background: #D1D5DB;
+            border: 2px solid var(--ml-dark);
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: var(--ml-green);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            padding: 24px;
+            border: 2px solid var(--ml-dark);
+            background: white;
+            box-shadow: 6px 6px 0px var(--ml-dark);
+        }
+
+        .card h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 15px;
+            margin-bottom: 0;
+            color: var(--ml-gray);
+        }
+
+        .joy-image {
+            width: 100%;
+            border: 3px solid var(--ml-dark);
+            box-shadow: 10px 10px 0px var(--ml-green);
+            margin-bottom: 30px;
+        }
+
+        .footer {
+            padding: 80px 60px;
+            background: var(--ml-dark);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--ml-green);
+            color: white;
+            padding: 24px 48px;
+            font-size: 22px;
+            font-weight: 800;
+            text-decoration: none;
+            text-transform: uppercase;
+            border: 3px solid var(--ml-green);
+            box-shadow: 8px 8px 0px rgba(255,255,255,0.1);
+            transition: all 0.1s;
+        }
+
+        .cta-btn:hover {
+            transform: translate(4px, 4px);
+            box-shadow: 0px 0px 0px var(--ml-green);
+        }
+
+        @media (max-width: 640px) {
+            .container { margin: 0; }
+            .header, .section, .footer { padding: 60px 24px; }
+            .hero-title { font-size: 44px; }
+            .skill-matrix, .card-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="hero-title">Muyyuddeen<br>Thayoob</h1>
+            <p class="hero-subtitle">Artist // Architect // Engineer</p>
+        </header>
+
+        <!-- ARTIST TO DEVELOPER -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-label">THE ORIGIN STORY</span>
+                <h2 class="section-title">Before I was a developer, I was an artist</h2>
+            </div>
+            <p>
+                Not the digital kind. The hands-on, messy, experimental kind. I used to create things from scratch—handmade crafts, shell artworks, small creative builds—anything that let me turn an idea into something real.
+            </p>
+            <div class="quote-block">
+                "The same mindset I used to create art is the same mindset needed to build software."
+            </div>
+            <p>
+                Start with an idea. Break it down. Build step-by-step. Refine until it <strong>feels right</strong>. That’s how I moved from creating physical things to building real-world applications used by people.
+            </p>
+        </section>
+
+        <!-- WHAT I WORK ON -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-label">PRACTICE</span>
+                <h2 class="section-title">What I work on today</h2>
+            </div>
+            <p>Currently, I work as a Full Stack Engineer in a startup environment, where experimentation is part of the job. I’ve built systems that people depend on:</p>
+            
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Multi-tenant SaaS Billing</h4>
+                    <p>Invoicing, customer management, and high-scale reporting.</p>
+                </div>
+                <div class="card">
+                    <h4>E-commerce Systems</h4>
+                    <p>Complex vendor workflows and seamless payment integrations.</p>
+                </div>
+                <div class="card">
+                    <h4>Multi-role Dashboards</h4>
+                    <p>Secure RBAC for students, faculty, and administrators.</p>
+                </div>
+                <div class="card">
+                    <h4>Mobile Backend</h4>
+                    <p>Powering community management and real-time visitor tracking.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE FEEL RIGHT MOMENT -->
+        <section class="section" style="background: #FAFAFA;">
+            <div class="section-header">
+                <span class="section-label">CHALLENGE #1</span>
+                <h2 class="section-title">A moment that changed how I build</h2>
+            </div>
+            <p>While working on a billing dashboard, I noticed something subtle: It worked, but it didn’t <strong>feel smooth</strong>. As data grew, the UI started slowing down.</p>
+            
+            <div class="highlight-box">
+                <p>I didn't ignore it. I broke it down: analyzed queries, checked API performance, and observed rendering behavior. I fixed it by optimizing queries, introducing lazy loading, and cleaning up rendering logic. The result wasn’t just faster performance—it was a better experience.</p>
+            </div>
+            
+            <p>I now ask: <strong>"Does it work? and does it feel right?"</strong></p>
+        </section>
+
+        <!-- THE DRAG & DROP EDITOR -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-label">CHALLENGE #2</span>
+                <h2 class="section-title">Building your Drag-and-Drop Editor</h2>
+            </div>
+            <p>Building something like MailerLite's editor is exactly the kind of problem I enjoy. It looks simple—but it’s not. Maintaining smoothness as complexity grows is the real challenge.</p>
+            
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Virtualization</h4>
+                    <p>Rendering only visible components to keep the canvas light.</p>
+                </div>
+                <div class="card">
+                    <h4>Predictable State</h4>
+                    <p>Keeping state minimal and updates controlled for high performance.</p>
+                </div>
+                <div class="card">
+                    <h4>Interaction Throttling</h4>
+                    <p>Optimizing high-frequency drag events to ensure zero lag.</p>
+                </div>
+                <div class="card">
+                    <h4>Atomic Rendering</h4>
+                    <p>Isolating component updates to reduce unnecessary re-renders.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS MATRIX -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-label">PROFICIENCY</span>
+                <h2 class="section-title">My Toolkit (1-5)</h2>
+            </div>
+            <div class="skill-matrix">
+                <div class="skill-item">
+                    <div class="skill-info"><span>Vue.js</span> <span class="skill-level">4.0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>React.js</span> <span class="skill-level">4.0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>HTML, CSS, JS</span> <span class="skill-level">4.5</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Tailwind CSS</span> <span class="skill-level">4.0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>PHP & Laravel</span> <span class="skill-level">4.0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Databases</span> <span class="skill-level">4.0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>TypeScript</span> <span class="skill-level">3.5</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 70%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPARK JOY -->
+        <section class="section" style="background: var(--ml-dark); color: white;">
+            <div class="section-header">
+                <span class="section-label" style="color: var(--ml-green);">SPARK JOY</span>
+                <h2 class="section-title" style="color: white;">Beyond the Terminal</h2>
+            </div>
+            <img src="conch_shell_art_1774241060230.png" alt="Conch Shell Art" class="joy-image">
+            <p style="color: #A1A1AA;">
+                I still create. Not always with shells or materials anymore—but with systems, interfaces, and ideas. I rebuild things just to make them better. Because for me, building is not just work. It’s something I genuinely enjoy.
+            </p>
+        </section>
+
+        <footer class="footer">
+            <h3 style="margin-bottom: 30px; font-size: 32px;">Ready to grow with your team.</h3>
+            <a href="mailto:thayoob.dev@gmail.com" class="cta-btn">Initiate Connection</a>
+            <p style="margin-top: 50px; font-size: 14px; opacity: 0.6;">
+                Muyyuddeen Thayoob // MailerLite Application 2024
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
